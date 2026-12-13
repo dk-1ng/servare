@@ -30,18 +30,18 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.5",
-    "dashjs": "^5.2.1",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
-    "hls.js": "^1.7.3",
-    "prettier": "^3.9.10",
+    "@types/node": "^26.6.11",
+    "dashjs": "^5.3.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "hls.js": "^1.7.4",
+    "prettier": "^3.10.2",
     "puppeteer-core": "^25.16.0",
     "typescript": "~6.0.3",
-    "typescript-eslint": "^8.72.0",
-    "vitest": "^5.0.5",
-    "web-ext": "^10.8.0",
-    "wxt": "^0.21.4"
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^5.1.2",
+    "web-ext": "^10.9.0",
+    "wxt": "^0.21.5"
   },
   "dependencies": {
     "zod": "^4.6.7"
